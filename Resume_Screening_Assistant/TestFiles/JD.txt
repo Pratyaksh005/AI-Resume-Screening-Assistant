@@ -1,0 +1,36 @@
+Job Title: Software Engineer (Backend)
+
+Job Description:
+We are looking for a Software Engineer (Backend) who is passionate about building scalable web applications and APIs.
+The ideal candidate should have strong problem-solving skills and hands-on experience with Python-based backend development.
+
+Responsibilities:
+- Design, develop, and maintain backend services using Python
+- Build and consume RESTful APIs
+- Work with databases such as MySQL / PostgreSQL / MongoDB
+- Write clean, maintainable, and efficient code
+- Collaborate with frontend developers and product teams
+- Debug and optimize application performance
+- Participate in code reviews and team discussions
+
+Required Skills:
+- Strong knowledge of Python
+- Experience with backend frameworks like Django or Flask
+- Understanding of REST APIs
+- Basic knowledge of SQL and NoSQL databases
+- Familiarity with Git/GitHub
+- Understanding of OOP concepts
+- Good problem-solving and communication skills
+
+Good to Have:
+- Experience with Docker
+- Basic knowledge of Cloud platforms (AWS/GCP/Azure)
+- Familiarity with Linux
+- Exposure to CI/CD pipelines
+
+Education:
+Bachelor’s degree in Computer Science / IT / related field
+Relevant internships or project experience is a plus
+
+Experience:
+0–2 years (Freshers with strong projects are welcome)
